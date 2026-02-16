@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="684cb32d-384f-45c4-9fb1-c053f09fecf9" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/dao/ProfilDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/entities/Profil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/PROJET-APP-BIB/images/Fruits-Market-master/Fruits-Market-master.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/PROJET-APP-BIB/images/Fruits-Market-master/Fruits-Market-master/FruitMarket/FruitMarket.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/PROJET-APP-BIB/images/Fruits-Market-master/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../1.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA/ARAMA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA/AV2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA/Green and Orange African Even Instagram Post.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA/aa.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA/ab. Illustration of friend - 46662502" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA/src/Compte.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../ARAMA/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Arama.xlsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Archithecture Virtuel.eddx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../CCL2RI/1.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../CCL2RI/Form1.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../CCL2RI/Form2.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../CCL2RI/asso.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../CCL2RI/calc.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../CCL2RI/calc2.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../CCL2RI/calendrier.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../CCL2RI/calendrier2.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../CCL2RI/calendrier_bootstrap.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../CCL2RI/calendrier_css.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../CCL2RI/form.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Composition_Python_Essentials_1er_semestre_24_25.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Concours_L2RI/Exercice.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Concours_L2RI/Exercice.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Concours_L2RI/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Examen CCNA.pka" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Exposé_Complet_DBIR.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Exposé_DBIR.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Exposé_DBIR_Complet.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../GestionStock/GestionStock/GestionStock.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Git-2.49.0-64-bit.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Installation de truenas.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2 RI JAVA.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI - Raccourci.lnk" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/1Cours.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Admin Reseau Linux - L2/Configuration détaillée de Virtual Hosts Apache sur AlmaLinux.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Admin Reseau Linux - L2/Configuration_reseau_nmcli_AlmaLinux.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Admin Reseau Linux - L2/Configuration_serveur_DHCP_AlmaLinux.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Admin Reseau Linux - L2/chapitre-2-gestion-fichiers-sous-linux.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Anglais/0731-uml-diagrammes-de-cas-dutilisation.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Anglais/1.wav" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Anglais/2.wav" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Anglais/3.wav" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Anglais/Et3-2CasUtilisation (1).pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Anglais/Et3-2CasUtilisation.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Anglais/Les essentiels mots en Anglais.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Anglais/UML-01_Use_Case.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Anglais/télécharger.jpeg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Anglais/~$s essentiels mots en Anglais.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/Energie1.docx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/ARAMA/ARAMA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/0412-bases-du-langage-programmation-java.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/0421-introduction-au-langage-java.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/Java de Base Mr NDIAYE.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/.idea/L2 RI JAVA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/.mvn/wrapper/maven-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/src/main/java/com/example/correction_fonction/HelloApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/src/main/java/com/example/correction_fonction/HelloController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/src/main/java/module-info.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/Correction_fonction/src/main/resources/com/example/correction_fonction/hello-view.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/.mvn/wrapper/maven-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/src/main/java/com/example/correction_fonction/HelloApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/src/main/java/com/example/correction_fonction/HelloController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/src/main/java/module-info.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/Correction_fonction/src/main/resources/com/example/correction_fonction/hello-view.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/correction td/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/correction td/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/correction td/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/correction td/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/correction td/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/correction td/correction td.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/correction td/src/Fonction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/L2 RI JAVA/L2 RI JAVA/correction td/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/correction td/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/correction td/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/correction td/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/correction td/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/correction td/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/correction td/correction td.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/correction td/src/Fonction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/L2 RI JAVA/correction td/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/TD FONCTION.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/TD/TD2.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Cours/nouveau 1.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/DEVOIR/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/DEVOIR/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/DEVOIR/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/DEVOIR/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/DEVOIR/DEVOIR.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/DEVOIR/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Java de Base Mr NDIAYE.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Myfonction/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Myfonction/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Myfonction/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Myfonction/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Myfonction/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Myfonction/Myfonction.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Myfonction/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Myfonction/src/methode.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_HERITAGE/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_HERITAGE/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_HERITAGE/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_HERITAGE/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_HERITAGE/ARAMA_HERITAGE.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_HERITAGE/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_HERITAGE/src/Model/Enseignant.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_HERITAGE/src/Model/Etudiant.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_HERITAGE/src/Model/Personne.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_V.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_V/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_V/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_V/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_V/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_V/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_V/ARAMA_V.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_V/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/ARAMA_V/src/Model/Voiture.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/CASPRETIQUE1/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/CASPRETIQUE1/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/CASPRETIQUE1/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/CASPRETIQUE1/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/CASPRETIQUE1/CASPRETIQUE1.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/CASPRETIQUE1/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/CASPRETIQUE1/src/Voiture.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion/Classe_abstrait_notion.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion/src/controller/IPersonne.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion/src/controller/IPersonneImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion/src/model/Enseignant.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion/src/model/Etudiant.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Classe_abstrait_notion/src/model/Personne.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Correctionminibank/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Correctionminibank/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Correctionminibank/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Correctionminibank/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Correctionminibank/Correctionminibank.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Correctionminibank/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Cours.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_GESTION_VECHICULE.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_GESTION_VECHICULE/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_GESTION_VECHICULE/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_GESTION_VECHICULE/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_GESTION_VECHICULE/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_GESTION_VECHICULE/.idea/uiDesigner.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_GESTION_VECHICULE/DEVOIR_GESTION_VECHICULE.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_GESTION_VECHICULE/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_GESTION_VECHICULE/src/Model/Moto.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_GESTION_VECHICULE/src/Model/Vehicule.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_GESTION_VECHICULE/src/Model/Voiture.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_HERITAGE_ARAMA/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_HERITAGE_ARAMA/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_HERITAGE_ARAMA/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_HERITAGE_ARAMA/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_HERITAGE_ARAMA/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_HERITAGE_ARAMA/TP_HERITAGE_ARAMA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_HERITAGE_ARAMA/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_HERITAGE_ARAMA/src/Model/Enseignant.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_HERITAGE_ARAMA/src/Model/Etudiant.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/DEVOIR_HERITAGE_ARAMA/src/Model/Personne.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/EXERCICEHOME/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/EXERCICEHOME/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/EXERCICEHOME/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/EXERCICEHOME/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/EXERCICEHOME/EXERCICEHOME.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/EXERCICEHOME/src/Fonction.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/EXERCICEHOME/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_ECOLE/src/main/java/org/example/MainImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_ECOLE/src/main/java/org/example/Utilisateur.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_STOCKAGE/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_STOCKAGE/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_STOCKAGE/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_STOCKAGE/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_STOCKAGE/.idea/uiDesigner.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_STOCKAGE/GESTION_STOCKAGE.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_STOCKAGE/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_STOCKAGE/src/entites/Categorie.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_STOCKAGE/src/entites/Produits.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_STOCKAGE/src/entites/User.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_STOCKAGE/src/metier/IStockage.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GESTION_STOCKAGE/src/metier/IStockageImpl.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GestionStock (1)/GestionStock/GestionStock.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/GestionStock (1)/GestionStock/utilisateur.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_Voiture/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_Voiture/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_Voiture/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_Voiture/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_Voiture/Gestion_Voiture.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_Voiture/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_Voiture/src/Model/Voiture.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_animal/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_animal/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_animal/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_animal/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_animal/.idea/uiDesigner.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_animal/Gestion_compte.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_animal/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Gestion_animal/src/model/Compte.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Heritage/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Heritage/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Heritage/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Heritage/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Heritage/.idea/uiDesigner.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Heritage/Heritage.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Heritage/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Heritage/src/Model/Enseignant.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Heritage/src/Model/Etudiant.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/Heritage/src/Model/Personne.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA.zip" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/POOL2RI/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/POOL2RI/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/POOL2RI/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/POOL2RI/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/POOL2RI/.idea/uiDesigner.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/POOL2RI/POOL2RI.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/POOL2RI/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/POOL2RI/src/Personne.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/POOL2RI/src/model/Compte.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JAVA/S4POO.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JDBC_FIRST_PROJET/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JDBC_FIRST_PROJET/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JDBC_FIRST_PROJET/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/JDBC_FIRST_PROJET/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POOARAMA/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POOARAMA/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POOARAMA/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POOARAMA/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POOARAMA/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POOARAMA/POOARAMA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POOARAMA/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POOARAMA/src/Persnne.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POOARAMA/src/Voiture.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POO_ABSTRAIT/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POO_ABSTRAIT/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POO_ABSTRAIT/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POO_ABSTRAIT/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POO_ABSTRAIT/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POO_ABSTRAIT/POO_ABSTRAIT.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POO_ABSTRAIT/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POO_ABSTRAIT/src/Mali_model/Etudiant.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/POO_ABSTRAIT/src/Mali_model/Personne.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/TDHERIATAGEISIKMRICS25.rar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/TDHERIATAGEISIKMRICS25/TDHERIATAGEISIKMRICS25/TDHERIATAGEISIKMRICS25.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/TP_HERITAGE_ARAMA/TP_HERITAGE_ARAMA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/classabstrait/classabstrait.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/jav - Copie/jav/GestionStock/GestionStock.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/jav/jav/GestionStock/GestionStock.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/jav/jav/GestionStock/categories.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/jav/jav/GestionStock/produits.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/S4POO/minibanque/src/main/java/org/example/Utilisateur.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TABLEAUX/TABLEAUX.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/ARAMA YACOUBA/TP2calculatrice/TP2.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/ARAMA YACOUBA/TP4mention/TP4.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/ARAMA YACOUBA/TP9Voyelle/TP5.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/Devinette/Devinette.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/Devinnete1/Devinnete1.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/NBPREMIERCOMPTE/NBPREMIERCOMPTE.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/Nbpremier/Nbpremier.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/Parfait/Parfait.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/TP22.11.2024/TP22.11.2024.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/TP2calculatrice/TP2.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/TP4mention/TP4.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/TP9Voyelle/TP5.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TP JAVA/YACOUBA ARAMA/YACOUBA ARAMA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TPJAVAARAMA/.idea/TPJAVA___ARAMA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TPJAVAARAMA/Alpha/Alpha.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TPJAVAARAMA/CORRECTION TAB/CORRECTION TAB.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TPJAVAARAMA/Coursdu11-12/Coursdu11-12.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TPJAVAARAMA/Devoir/Devoir.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TPJAVAARAMA/Fonction/Fonction.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TPJAVAARAMA/GENERATION_TABLEAU/GENERATION_TABLEAU.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TPJAVAARAMA/GENERATION_TABLEAU/TPJAVA__ARAMA_YACOUBA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TPJAVAARAMA/MyFonction/MyFonction.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TPJAVAARAMA/TPARAMAYACOUBA/TPARAMAYACOUBA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/TPJAVAARAMA/TPMaison/TPMaison.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Tableau/Tableau.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Test/Test.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Test2/Test2.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Yacouba Arama/.idea/Yacouba Arama.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Yacouba Arama/TPARAMA/TPARAMA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Yacouba Arama/TP_YACOUBA_ARAMA/TP_YACOUBA_ARAMA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Yacouba Arama/YACOUBA_ARAMA_L2RI/YACOUBA_ARAMA_L2RI.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Yacouba Arama/Yacouba_Arama/Yacouba_Arama.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/JAVA/Yacouba Arama/untitled/untitled.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/L2/L2RI/JAVAEXO/JAVAEXO.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/L2/L2RI/Variable/Variable.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/L2/L2RI/exojava/Collection.java/Collection.java.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/L2/L2RI/exojava/Creation_app_java.java/Creation_app_java.java.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/L2/L2RI/exojava/TPMENU_CLASSE_ARDR.JAVA/TPMENU_CLASSE_ARDR.JAVA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/L2/L2RI/exojava/Tpprojet.php/Tpprojet.java.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/L2/L2RI/exojava/revision.java/revision.java.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/PHP/COURS-PHP/.idea/COURS-PHP.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/PHP/COURS-PHPM/.idea/COURS-PHPM.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/PHP/Tableau/.idea/Tableau.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/PHP/untitled/.idea/untitled.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/PYTHON/YACOUBA_ARAMA/.idea/YACOUBA_ARAMA.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L2RI/vaiable/vaiable.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/app.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/config.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/docs/INSTALL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/docs/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/docs/WORKFLOW.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/forms.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/instance/site.db" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/migrations/README" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/migrations/alembic.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/migrations/env.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/migrations/script.py.mako" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/migrations/versions/ce32a041f44c_création_du_modèle_user.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/models.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/routes/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/routes/user_routes.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/static/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/templates/add.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/templates/base.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/templates/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/templates/update.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/tests/requirements.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/environments/flask_project/tests/test_user.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/app.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/config.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/docs/INSTALL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/docs/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/docs/WORKFLOW.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/forms.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/instance/site.db" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/migrations/README" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/migrations/alembic.ini" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/migrations/env.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/migrations/script.py.mako" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/migrations/versions/ce32a041f44c_création_du_modèle_user.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/models.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/routes/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/routes/user_routes.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/static/style.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/templates/add.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/templates/base.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/templates/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/templates/update.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/tests/requirements.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/DEVNET/PROJET_PERSO/groupe1/flask_project/tests/test_user.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/GESTION_ETUDIANTS/src/controleur/IEtablissement.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/GESTION_ETUDIANTS/src/controleur/IEtablissementImplement.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/GESTION_ETUDIANTS/src/model/Enseignant.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/GESTION_ETUDIANTS/src/model/Etudiants.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/GESTION_ETUDIANTS/src/model/Personne.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/Gestion des etudiants (2)/Gestion des etudiants/src/Modele/DB.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/Gestion des etudiants (3)/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/ARAMA_YACOUBA_DEVOIR/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/ARAMA_YACOUBA_DEVOIR/src/main/java/com/example/arama_yacouba_devoir/DB.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/ARAMA_YACOUBA_DEVOIR/src/main/java/com/example/arama_yacouba_devoir/PersonneBase.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/ARAMA_YACOUBA_DEVOIR/src/main/java/com/example/arama_yacouba_devoir/PersonneN.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/ARAMA_YACOUBA_DEVOIR/src/main/resources/com/example/arama_yacouba_devoir/mysql-connector-java-8.0.20.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/FIRST_FORMULAIRE/src/main/java/com/example/first_formulaire/DB.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/FIRST_FORMULAIRE/src/main/java/com/example/first_formulaire/DB.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/FIRST_FORMULAIRE/src/main/java/com/example/first_formulaire/Personne.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/FIRST_FORMULAIRE/src/main/java/com/example/first_formulaire/Personne.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/FIRST_FORMULAIRE/src/main/java/com/example/first_formulaire/PersonneDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/FIRST_FORMULAIRE/src/main/java/com/example/first_formulaire/PersonneDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/GESTION_ETUDIANTS/GESTION_ETUDIANTS.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/GESTION_ETUDIANTS/src/model/DB.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/GESTION_STUDENT/GESTION_STUDENT.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/GESTION_STUDENT/Studen_Gestion/Gestion des etudiants.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/GESTION_STUDT/GESTION_STUDT.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/GESTION_STUDT/Gestion des etudiants/Gestion des etudiants.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/GESTION_STUDT/Gestion des etudiants/mysql-connector-java-8.0.20.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/Gestion des etudiants (2)/Gestion des etudiants (2).iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/Gestion des etudiants (2)/Gestion des etudiants/Gestion des etudiants.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/Gestion des etudiants (3)/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/Gestion des etudiants (3)/.idea/libraries/mysql_connector_java_8_0_20.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/Gestion des etudiants (3)/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/Gestion des etudiants (3)/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/Gestion des etudiants (3)/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/Gestion des etudiants (3)/Gestion des etudiants (3).iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/Gestion des etudiants (3)/Gestion des etudiants/Gestion des etudiants.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/FormEtudiantController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/FormEtudiantController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/FormLoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/FormLoginController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/InscriptionController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/InscriptionController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/Util/DB.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/Util/DB.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/dao/UserDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/dao/UserDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/entities/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/java/com/example/demo1/entities/User.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/resources/com/example/demo1/FormEtudiant.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/resources/com/example/demo1/FormEtudiant.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/resources/com/example/demo1/FormInscription.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/resources/com/example/demo1/FormInscription.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/resources/com/example/demo1/FormLogin.fxml" beforeDir="false" afterPath="$PROJECT_DIR$/../../../L3RI_PRO26/JAVA_POO/JAVAP/TPREDIRECTIONFXJAVA/src/main/resources/com/example/demo1/FormLogin.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../PatieArama/PatieArama.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../PatieArama/StudentMGR/Gestion des etudiants.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../www/Myprojet/.idea/Myprojet.iml" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="FxmlFile" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="39V0p96meUMqNZA7YYLpcYgazTN" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/dell Arama/Desktop/PRO26_PERSO/GESTION-BIBLIOTHEQUE/livrehome/src/main/java/com/example/livrehome&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.project.maven.repository.indices&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\dell Arama\Desktop\PRO26_PERSO\GESTION-BIBLIOTHEQUE\livrehome\src\main\java\com\example\livrehome" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="684cb32d-384f-45c4-9fb1-c053f09fecf9" name="Changes" comment="" />
+      <created>1770766116645</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770766116645</updated>
+    </task>
+    <servers />
+  </component>
+</project>
